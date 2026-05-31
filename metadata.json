@@ -1,0 +1,6 @@
+{
+  "name": "TuChamba Web App",
+  "description": "Navegador web dedicado para acceder directamente a TuChamba (https://tuchamba.com.mx/)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
